@@ -1,5 +1,5 @@
 {
- "guncellendi": 1795972845501,
+ "guncellendi": 1795972851775,
  "kategoriler": [
   {
    "id": "kahvalti",
@@ -673,6 +673,22 @@
    }
   },
   {
+   "id": "sade-fava",
+   "kat": "meze",
+   "ad": "Sade fava",
+   "tip": "boy",
+   "boylar": [
+    {
+     "ad": "Küçük",
+     "fiyat": 140
+    },
+    {
+     "ad": "Büyük",
+     "fiyat": 280
+    }
+   ]
+  },
+  {
    "id": "karpuz",
    "kat": "meze",
    "ad": "Karpuz",
@@ -725,22 +741,6 @@
     "de": "Eingelegte Rote Bete",
     "fr": "Betteraves marinées"
    }
-  },
-  {
-   "id": "sade-fava",
-   "kat": "meze",
-   "ad": "Sade fava",
-   "tip": "boy",
-   "boylar": [
-    {
-     "ad": "Küçük",
-     "fiyat": 140
-    },
-    {
-     "ad": "Büyük",
-     "fiyat": 280
-    }
-   ]
   },
   {
    "id": "biber-tursusu",
