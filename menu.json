@@ -1,5 +1,5 @@
 {
- "guncellendi": 1795972811246,
+ "guncellendi": 1795972815379,
  "kategoriler": [
   {
    "id": "kahvalti",
@@ -1026,6 +1026,22 @@
    }
   },
   {
+   "id": "sade-fava",
+   "kat": "meze",
+   "ad": "Sade fava",
+   "tip": "boy",
+   "boylar": [
+    {
+     "ad": "Küçük",
+     "fiyat": 140
+    },
+    {
+     "ad": "Büyük",
+     "fiyat": 280
+    }
+   ]
+  },
+  {
    "id": "ot-tabagi",
    "kat": "meze",
    "ad": "Ot Tabağı",
@@ -1066,22 +1082,6 @@
     "de": "Abgetropfter Joghurt",
     "fr": "Yaourt égoutté"
    }
-  },
-  {
-   "id": "sade-fava",
-   "kat": "meze",
-   "ad": "Sade fava",
-   "tip": "boy",
-   "boylar": [
-    {
-     "ad": "Küçük",
-     "fiyat": 140
-    },
-    {
-     "ad": "Büyük",
-     "fiyat": 280
-    }
-   ]
   },
   {
    "id": "meyve",
