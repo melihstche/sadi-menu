@@ -1,5 +1,5 @@
 {
- "guncellendi": 1795942527611,
+ "guncellendi": 1795942554841,
  "kategoriler": [
   {
    "id": "kahvalti",
@@ -3569,6 +3569,13 @@
    "ad": "Küçük Cam Șișe Şalgam",
    "tip": "adet",
    "fiyat": 140
+  },
+  {
+   "id": "buyuk-cam-i-e-salgam",
+   "kat": "icecek",
+   "ad": "Büyük Cam Șișe Şalgam",
+   "tip": "adet",
+   "fiyat": 260
   }
  ],
  "boyCev": {
