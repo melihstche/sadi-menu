@@ -1,5 +1,5 @@
 {
- "guncellendi": 1795950484736,
+ "guncellendi": 1795964491808,
  "kategoriler": [
   {
    "id": "kahvalti",
@@ -567,27 +567,6 @@
     "en": "Haydari with Pickles",
     "de": "Haydari mit Essiggemüse",
     "fr": "Haydari aux légumes marinés"
-   }
-  },
-  {
-   "id": "fava",
-   "kat": "meze",
-   "ad": "Fava",
-   "tip": "boy",
-   "boylar": [
-    {
-     "ad": "Küçük",
-     "fiyat": 140
-    },
-    {
-     "ad": "Büyük",
-     "fiyat": 280
-    }
-   ],
-   "cev": {
-    "en": "Fava (broad bean purée)",
-    "de": "Fava (Bohnenpüree)",
-    "fr": "Fava (purée de fèves)"
    }
   },
   {
