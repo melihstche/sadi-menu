@@ -1,5 +1,5 @@
 {
- "guncellendi": 1795972903477,
+ "guncellendi": 1795972917811,
  "kategoriler": [
   {
    "id": "kahvalti",
@@ -3251,26 +3251,25 @@
    }
   },
   {
-   "id": "hamsi-marin",
+   "id": "tekmil-fava",
    "kat": "meze",
-   "ad": "hamsi marin",
+   "ad": "Tekmil fava",
    "tip": "boy",
    "boylar": [
     {
      "ad": "Küçük",
-     "fiyat": 200
+     "fiyat": 140
     },
     {
      "ad": "Büyük",
-     "fiyat": 400
+     "fiyat": 280
     }
-   ],
-   "yok": true
+   ]
   },
   {
-   "id": "subye-yumurtasi",
+   "id": "hamsi-marin",
    "kat": "meze",
-   "ad": "sübye yumurtası",
+   "ad": "hamsi marin",
    "tip": "boy",
    "boylar": [
     {
@@ -3304,6 +3303,30 @@
    ]
   },
   {
+   "id": "subye-yumurtasi",
+   "kat": "meze",
+   "ad": "sübye yumurtası",
+   "tip": "boy",
+   "boylar": [
+    {
+     "ad": "Küçük",
+     "fiyat": 200
+    },
+    {
+     "ad": "Büyük",
+     "fiyat": 400
+    }
+   ],
+   "yok": true
+  },
+  {
+   "id": "palamut-buglama",
+   "kat": "balik",
+   "ad": "palamut buğlama",
+   "tip": "porsiyon",
+   "fiyat": 500
+  },
+  {
    "id": "koz-biber",
    "kat": "meze",
    "ad": "köz biber",
@@ -3319,13 +3342,6 @@
     }
    ],
    "yok": true
-  },
-  {
-   "id": "palamut-buglama",
-   "kat": "balik",
-   "ad": "palamut buğlama",
-   "tip": "porsiyon",
-   "fiyat": 500
   },
   {
    "id": "levrek-marin",
@@ -3362,23 +3378,6 @@
    "yok": true
   },
   {
-   "id": "muhrudar",
-   "kat": "meze",
-   "ad": "Mührüdar",
-   "tip": "boy",
-   "boylar": [
-    {
-     "ad": "Küçük",
-     "fiyat": 145
-    },
-    {
-     "ad": "Büyük",
-     "fiyat": 290
-    }
-   ],
-   "yok": true
-  },
-  {
    "id": "tekir",
    "kat": "balik",
    "ad": "Tekir",
@@ -3394,9 +3393,9 @@
    "fiyat": 1750
   },
   {
-   "id": "kereviz-tarator",
+   "id": "muhrudar",
    "kat": "meze",
-   "ad": "Kereviz tarator",
+   "ad": "Mührüdar",
    "tip": "boy",
    "boylar": [
     {
@@ -3449,11 +3448,20 @@
    "fiyat": 150
   },
   {
-   "id": "karnibahar-salatasi",
+   "id": "kereviz-tarator",
    "kat": "meze",
-   "ad": "Karnıbahar salatası",
-   "tip": "porsiyon",
-   "fiyat": 280,
+   "ad": "Kereviz tarator",
+   "tip": "boy",
+   "boylar": [
+    {
+     "ad": "Küçük",
+     "fiyat": 145
+    },
+    {
+     "ad": "Büyük",
+     "fiyat": 290
+    }
+   ],
    "yok": true
   },
   {
@@ -3472,20 +3480,12 @@
    ]
   },
   {
-   "id": "tekmil-fava",
+   "id": "karnibahar-salatasi",
    "kat": "meze",
-   "ad": "Tekmil fava",
-   "tip": "boy",
-   "boylar": [
-    {
-     "ad": "Küçük",
-     "fiyat": 140
-    },
-    {
-     "ad": "Büyük",
-     "fiyat": 280
-    }
-   ]
+   "ad": "Karnıbahar salatası",
+   "tip": "porsiyon",
+   "fiyat": 280,
+   "yok": true
   },
   {
    "id": "kereviz-tarator-2",
