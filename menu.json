@@ -1,5 +1,5 @@
 {
- "guncellendi": 1795964491808,
+ "guncellendi": 1795964527382,
  "kategoriler": [
   {
    "id": "kahvalti",
@@ -3554,6 +3554,22 @@
    "ad": "Büyük Cam Șișe Şalgam",
    "tip": "adet",
    "fiyat": 260
+  },
+  {
+   "id": "tekmil-fava",
+   "kat": "meze",
+   "ad": "Tekmil fava",
+   "tip": "boy",
+   "boylar": [
+    {
+     "ad": "Küçük",
+     "fiyat": 140
+    },
+    {
+     "ad": "Büyük",
+     "fiyat": 280
+    }
+   ]
   }
  ],
  "boyCev": {
