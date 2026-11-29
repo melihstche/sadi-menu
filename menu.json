@@ -1,5 +1,5 @@
 {
- "guncellendi": 1795972984490,
+ "guncellendi": 1795972991315,
  "kategoriler": [
   {
    "id": "kahvalti",
@@ -677,6 +677,22 @@
    }
   },
   {
+   "id": "tekmil-fava",
+   "kat": "meze",
+   "ad": "Tekmil fava",
+   "tip": "boy",
+   "boylar": [
+    {
+     "ad": "Küçük",
+     "fiyat": 140
+    },
+    {
+     "ad": "Büyük",
+     "fiyat": 280
+    }
+   ]
+  },
+  {
    "id": "kavun",
    "kat": "meze",
    "ad": "Kavun",
@@ -699,22 +715,6 @@
     "de": "Wassermelone",
     "fr": "Pastèque"
    }
-  },
-  {
-   "id": "tekmil-fava",
-   "kat": "meze",
-   "ad": "Tekmil fava",
-   "tip": "boy",
-   "boylar": [
-    {
-     "ad": "Küçük",
-     "fiyat": 140
-    },
-    {
-     "ad": "Büyük",
-     "fiyat": 280
-    }
-   ]
   },
   {
    "id": "antep",
