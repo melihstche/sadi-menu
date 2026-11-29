@@ -1,5 +1,5 @@
 {
- "guncellendi": 1795972771039,
+ "guncellendi": 1795972777117,
  "kategoriler": [
   {
    "id": "kahvalti",
@@ -3305,6 +3305,29 @@
    ]
   },
   {
+   "id": "sade-fava",
+   "kat": "meze",
+   "ad": "Sade fava",
+   "tip": "boy",
+   "boylar": [
+    {
+     "ad": "Küçük",
+     "fiyat": 140
+    },
+    {
+     "ad": "Büyük",
+     "fiyat": 280
+    }
+   ]
+  },
+  {
+   "id": "palamut-buglama",
+   "kat": "balik",
+   "ad": "palamut buğlama",
+   "tip": "porsiyon",
+   "fiyat": 500
+  },
+  {
    "id": "levrek-marin",
    "kat": "meze",
    "ad": "levrek marin",
@@ -3322,13 +3345,6 @@
    "yok": true
   },
   {
-   "id": "palamut-buglama",
-   "kat": "balik",
-   "ad": "palamut buğlama",
-   "tip": "porsiyon",
-   "fiyat": 500
-  },
-  {
    "id": "brokoli-2",
    "kat": "meze",
    "ad": "Brokoli",
@@ -3344,22 +3360,6 @@
     }
    ],
    "yok": true
-  },
-  {
-   "id": "sade-fava",
-   "kat": "meze",
-   "ad": "Sade fava",
-   "tip": "boy",
-   "boylar": [
-    {
-     "ad": "Küçük",
-     "fiyat": 140
-    },
-    {
-     "ad": "Büyük",
-     "fiyat": 280
-    }
-   ]
   },
   {
    "id": "muhrudar",
