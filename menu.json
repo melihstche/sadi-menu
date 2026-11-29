@@ -1,5 +1,5 @@
 {
- "guncellendi": 1795972815379,
+ "guncellendi": 1795972820226,
  "kategoriler": [
   {
    "id": "kahvalti",
@@ -984,6 +984,22 @@
    "yok": true
   },
   {
+   "id": "sade-fava",
+   "kat": "meze",
+   "ad": "Sade fava",
+   "tip": "boy",
+   "boylar": [
+    {
+     "ad": "Küçük",
+     "fiyat": 140
+    },
+    {
+     "ad": "Büyük",
+     "fiyat": 280
+    }
+   ]
+  },
+  {
    "id": "humus",
    "kat": "meze",
    "ad": "Humus",
@@ -1024,22 +1040,6 @@
     "de": "Aubergine-Joghurt mit Atom",
     "fr": "Aubergine-yaourt et atom"
    }
-  },
-  {
-   "id": "sade-fava",
-   "kat": "meze",
-   "ad": "Sade fava",
-   "tip": "boy",
-   "boylar": [
-    {
-     "ad": "Küçük",
-     "fiyat": 140
-    },
-    {
-     "ad": "Büyük",
-     "fiyat": 280
-    }
-   ]
   },
   {
    "id": "ot-tabagi",
