@@ -1,5 +1,5 @@
 {
- "guncellendi": 1795972971544,
+ "guncellendi": 1795972979559,
  "kategoriler": [
   {
    "id": "kahvalti",
@@ -743,6 +743,22 @@
    }
   },
   {
+   "id": "tekmil-fava",
+   "kat": "meze",
+   "ad": "Tekmil fava",
+   "tip": "boy",
+   "boylar": [
+    {
+     "ad": "Küçük",
+     "fiyat": 140
+    },
+    {
+     "ad": "Büyük",
+     "fiyat": 280
+    }
+   ]
+  },
+  {
    "id": "biber-tursusu",
    "kat": "meze",
    "ad": "Biber Turşusu",
@@ -827,22 +843,6 @@
     "de": "Haydari (Joghurt-Dip)",
     "fr": "Haydari (yaourt aux herbes)"
    }
-  },
-  {
-   "id": "tekmil-fava",
-   "kat": "meze",
-   "ad": "Tekmil fava",
-   "tip": "boy",
-   "boylar": [
-    {
-     "ad": "Küçük",
-     "fiyat": 140
-    },
-    {
-     "ad": "Büyük",
-     "fiyat": 280
-    }
-   ]
   },
   {
    "id": "kuru-cacik",
