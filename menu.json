@@ -1,5 +1,5 @@
 {
- "guncellendi": 1795972757854,
+ "guncellendi": 1795972765683,
  "kategoriler": [
   {
    "id": "kahvalti",
@@ -3395,12 +3395,20 @@
    "fiyat": 1750
   },
   {
-   "id": "karnibahar-salatasi",
+   "id": "sade-fava",
    "kat": "meze",
-   "ad": "Karnıbahar salatası",
-   "tip": "porsiyon",
-   "fiyat": 280,
-   "yok": true
+   "ad": "Sade fava",
+   "tip": "boy",
+   "boylar": [
+    {
+     "ad": "Küçük",
+     "fiyat": 140
+    },
+    {
+     "ad": "Büyük",
+     "fiyat": 280
+    }
+   ]
   },
   {
    "id": "istanbul-salata",
@@ -3441,6 +3449,29 @@
    "fiyat": 150
   },
   {
+   "id": "karnibahar-salatasi",
+   "kat": "meze",
+   "ad": "Karnıbahar salatası",
+   "tip": "porsiyon",
+   "fiyat": 280,
+   "yok": true
+  },
+  {
+   "id": "mevsim-salata",
+   "kat": "salata",
+   "ad": "Mevsim salata",
+   "tip": "porsiyon",
+   "fiyat": 170,
+   "icerikler": [
+    "Marul",
+    "roka",
+    "maydanoz",
+    "havuç",
+    "kırmızı lahana",
+    "kırmızı soğan"
+   ]
+  },
+  {
    "id": "kereviz-tarator-2",
    "kat": "meze",
    "ad": "Kereviz tarator",
@@ -3461,21 +3492,6 @@
    "yok": true
   },
   {
-   "id": "mevsim-salata",
-   "kat": "salata",
-   "ad": "Mevsim salata",
-   "tip": "porsiyon",
-   "fiyat": 170,
-   "icerikler": [
-    "Marul",
-    "roka",
-    "maydanoz",
-    "havuç",
-    "kırmızı lahana",
-    "kırmızı soğan"
-   ]
-  },
-  {
    "id": "yaprak-sarma",
    "kat": "meze",
    "ad": "yaprak sarma",
@@ -3491,22 +3507,6 @@
     }
    ],
    "yok": true
-  },
-  {
-   "id": "sade-fava",
-   "kat": "meze",
-   "ad": "Sade fava",
-   "tip": "boy",
-   "boylar": [
-    {
-     "ad": "Küçük",
-     "fiyat": 140
-    },
-    {
-     "ad": "Büyük",
-     "fiyat": 280
-    }
-   ]
   },
   {
    "id": "cerkez-ezmesi",
