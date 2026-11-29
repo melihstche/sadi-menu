@@ -1,5 +1,5 @@
 {
- "guncellendi": 1795972861338,
+ "guncellendi": 1795972868158,
  "kategoriler": [
   {
    "id": "kahvalti",
@@ -549,6 +549,22 @@
    }
   },
   {
+   "id": "sade-fava",
+   "kat": "meze",
+   "ad": "Sade fava",
+   "tip": "boy",
+   "boylar": [
+    {
+     "ad": "Küçük",
+     "fiyat": 140
+    },
+    {
+     "ad": "Büyük",
+     "fiyat": 280
+    }
+   ]
+  },
+  {
    "id": "tursulu-haydari",
    "kat": "meze",
    "ad": "Turşulu Haydari",
@@ -589,22 +605,6 @@
     "de": "Tarator",
     "fr": "Tarator"
    }
-  },
-  {
-   "id": "sade-fava",
-   "kat": "meze",
-   "ad": "Sade fava",
-   "tip": "boy",
-   "boylar": [
-    {
-     "ad": "Küçük",
-     "fiyat": 140
-    },
-    {
-     "ad": "Büyük",
-     "fiyat": 280
-    }
-   ]
   },
   {
    "id": "saksuka",
