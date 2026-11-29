@@ -1,5 +1,5 @@
 {
- "guncellendi": 1795972851775,
+ "guncellendi": 1795972861338,
  "kategoriler": [
   {
    "id": "kahvalti",
@@ -591,6 +591,22 @@
    }
   },
   {
+   "id": "sade-fava",
+   "kat": "meze",
+   "ad": "Sade fava",
+   "tip": "boy",
+   "boylar": [
+    {
+     "ad": "Küçük",
+     "fiyat": 140
+    },
+    {
+     "ad": "Büyük",
+     "fiyat": 280
+    }
+   ]
+  },
+  {
    "id": "saksuka",
    "kat": "meze",
    "ad": "Şakşuka",
@@ -671,22 +687,6 @@
     "de": "Melone",
     "fr": "Melon"
    }
-  },
-  {
-   "id": "sade-fava",
-   "kat": "meze",
-   "ad": "Sade fava",
-   "tip": "boy",
-   "boylar": [
-    {
-     "ad": "Küçük",
-     "fiyat": 140
-    },
-    {
-     "ad": "Büyük",
-     "fiyat": 280
-    }
-   ]
   },
   {
    "id": "karpuz",
