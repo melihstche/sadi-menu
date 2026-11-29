@@ -1,5 +1,5 @@
 {
- "guncellendi": 1795973016252,
+ "guncellendi": 1795973027016,
  "kategoriler": [
   {
    "id": "kahvalti",
@@ -549,22 +549,6 @@
    }
   },
   {
-   "id": "tekmil-fava",
-   "kat": "meze",
-   "ad": "Tekmil fava",
-   "tip": "boy",
-   "boylar": [
-    {
-     "ad": "Küçük",
-     "fiyat": 140
-    },
-    {
-     "ad": "Büyük",
-     "fiyat": 280
-    }
-   ]
-  },
-  {
    "id": "yogurtlu-patlican",
    "kat": "meze",
    "ad": "Yoğurtlu Patlıcan",
@@ -584,6 +568,22 @@
     "de": "Aubergine mit Joghurt",
     "fr": "Aubergine au yaourt"
    }
+  },
+  {
+   "id": "tekmil-fava",
+   "kat": "meze",
+   "ad": "Tekmil fava",
+   "tip": "boy",
+   "boylar": [
+    {
+     "ad": "Küçük",
+     "fiyat": 140
+    },
+    {
+     "ad": "Büyük",
+     "fiyat": 280
+    }
+   ]
   },
   {
    "id": "sade-fava",
