@@ -1,5 +1,5 @@
 {
- "guncellendi": 1795972868158,
+ "guncellendi": 1795972874183,
  "kategoriler": [
   {
    "id": "kahvalti",
@@ -528,6 +528,22 @@
    }
   },
   {
+   "id": "sade-fava",
+   "kat": "meze",
+   "ad": "Sade fava",
+   "tip": "boy",
+   "boylar": [
+    {
+     "ad": "Küçük",
+     "fiyat": 140
+    },
+    {
+     "ad": "Büyük",
+     "fiyat": 280
+    }
+   ]
+  },
+  {
    "id": "yogurtlu-patlican",
    "kat": "meze",
    "ad": "Yoğurtlu Patlıcan",
@@ -547,22 +563,6 @@
     "de": "Aubergine mit Joghurt",
     "fr": "Aubergine au yaourt"
    }
-  },
-  {
-   "id": "sade-fava",
-   "kat": "meze",
-   "ad": "Sade fava",
-   "tip": "boy",
-   "boylar": [
-    {
-     "ad": "Küçük",
-     "fiyat": 140
-    },
-    {
-     "ad": "Büyük",
-     "fiyat": 280
-    }
-   ]
   },
   {
    "id": "tursulu-haydari",
