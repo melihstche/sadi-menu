@@ -1,5 +1,5 @@
 {
- "guncellendi": 1795972753545,
+ "guncellendi": 1795972757854,
  "kategoriler": [
   {
    "id": "kahvalti",
@@ -3493,6 +3493,22 @@
    "yok": true
   },
   {
+   "id": "sade-fava",
+   "kat": "meze",
+   "ad": "Sade fava",
+   "tip": "boy",
+   "boylar": [
+    {
+     "ad": "Küçük",
+     "fiyat": 140
+    },
+    {
+     "ad": "Büyük",
+     "fiyat": 280
+    }
+   ]
+  },
+  {
    "id": "cerkez-ezmesi",
    "kat": "meze",
    "ad": "çerkez ezmesi",
@@ -3513,22 +3529,6 @@
    "id": "turkmen-dudugu",
    "kat": "meze",
    "ad": "türkmen düdüğü",
-   "tip": "boy",
-   "boylar": [
-    {
-     "ad": "Küçük",
-     "fiyat": 140
-    },
-    {
-     "ad": "Büyük",
-     "fiyat": 280
-    }
-   ]
-  },
-  {
-   "id": "sade-fava",
-   "kat": "meze",
-   "ad": "Sade fava",
    "tip": "boy",
    "boylar": [
     {
