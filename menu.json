@@ -1,5 +1,5 @@
 {
- "guncellendi": 1795972957675,
+ "guncellendi": 1795972971544,
  "kategoriler": [
   {
    "id": "kahvalti",
@@ -829,6 +829,22 @@
    }
   },
   {
+   "id": "tekmil-fava",
+   "kat": "meze",
+   "ad": "Tekmil fava",
+   "tip": "boy",
+   "boylar": [
+    {
+     "ad": "Küçük",
+     "fiyat": 140
+    },
+    {
+     "ad": "Büyük",
+     "fiyat": 280
+    }
+   ]
+  },
+  {
    "id": "kuru-cacik",
    "kat": "meze",
    "ad": "Kuru Cacık",
@@ -976,22 +992,6 @@
     "de": "Jalapeño",
     "fr": "Jalapeño"
    }
-  },
-  {
-   "id": "tekmil-fava",
-   "kat": "meze",
-   "ad": "Tekmil fava",
-   "tip": "boy",
-   "boylar": [
-    {
-     "ad": "Küçük",
-     "fiyat": 140
-    },
-    {
-     "ad": "Büyük",
-     "fiyat": 280
-    }
-   ]
   },
   {
    "id": "sogan-ruyasi",
