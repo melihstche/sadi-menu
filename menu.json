@@ -1,5 +1,5 @@
 {
- "guncellendi": 1795972917811,
+ "guncellendi": 1795972942473,
  "kategoriler": [
   {
    "id": "kahvalti",
@@ -2805,6 +2805,29 @@
    }
   },
   {
+   "id": "tekmil-fava",
+   "kat": "meze",
+   "ad": "Tekmil fava",
+   "tip": "boy",
+   "boylar": [
+    {
+     "ad": "Küçük",
+     "fiyat": 140
+    },
+    {
+     "ad": "Büyük",
+     "fiyat": 280
+    }
+   ]
+  },
+  {
+   "id": "angora-37-5",
+   "kat": "sarap",
+   "ad": "angora 37,5",
+   "tip": "adet",
+   "fiyat": 950
+  },
+  {
    "id": "kopeoglu",
    "kat": "meze",
    "ad": "köpeoğlu",
@@ -2823,35 +2846,6 @@
     "en": "Köpoğlu (grilled eggplant & pepper with garlic yogurt)",
     "de": "Köpoğlu (gegrillte Aubergine & Paprika mit Knoblauchjoghurt)",
     "fr": "Köpoğlu (aubergine et poivron grillés au yaourt à l'ail)"
-   },
-   "yok": true
-  },
-  {
-   "id": "angora-37-5",
-   "kat": "sarap",
-   "ad": "angora 37,5",
-   "tip": "adet",
-   "fiyat": 950
-  },
-  {
-   "id": "eksili-biber",
-   "kat": "meze",
-   "ad": "ekşili biber",
-   "tip": "boy",
-   "boylar": [
-    {
-     "ad": "Küçük",
-     "fiyat": 140
-    },
-    {
-     "ad": "Büyük",
-     "fiyat": 290
-    }
-   ],
-   "cev": {
-    "en": "Peppers in Sour Sauce",
-    "de": "Paprika in saurer Soße",
-    "fr": "Poivrons à la sauce aigre"
    },
    "yok": true
   },
@@ -2919,6 +2913,28 @@
    }
   },
   {
+   "id": "eksili-biber",
+   "kat": "meze",
+   "ad": "ekşili biber",
+   "tip": "boy",
+   "boylar": [
+    {
+     "ad": "Küçük",
+     "fiyat": 140
+    },
+    {
+     "ad": "Büyük",
+     "fiyat": 290
+    }
+   ],
+   "cev": {
+    "en": "Peppers in Sour Sauce",
+    "de": "Paprika in saurer Soße",
+    "fr": "Poivrons à la sauce aigre"
+   },
+   "yok": true
+  },
+  {
    "id": "salatalik-bavyera",
    "kat": "meze",
    "ad": "salatalık bavyera",
@@ -2950,28 +2966,6 @@
     "en": "Stuffed Mussels",
     "de": "Gefüllte Miesmuscheln",
     "fr": "Moules farcies"
-   },
-   "yok": true
-  },
-  {
-   "id": "mutebbel",
-   "kat": "meze",
-   "ad": "Mütebbel",
-   "tip": "boy",
-   "boylar": [
-    {
-     "ad": "Küçük",
-     "fiyat": 145
-    },
-    {
-     "ad": "Büyük",
-     "fiyat": 290
-    }
-   ],
-   "cev": {
-    "en": "Mutabal (smoky eggplant & yogurt dip)",
-    "de": "Mutabal (Auberginen-Joghurt-Dip)",
-    "fr": "Moutabal (purée d'aubergine fumée au yaourt)"
    },
    "yok": true
   },
@@ -3011,24 +3005,24 @@
    }
   },
   {
-   "id": "mantar-pilaki-2",
+   "id": "mutebbel",
    "kat": "meze",
-   "ad": "Mantar pilaki",
+   "ad": "Mütebbel",
    "tip": "boy",
    "boylar": [
     {
      "ad": "Küçük",
-     "fiyat": 140
+     "fiyat": 145
     },
     {
      "ad": "Büyük",
-     "fiyat": 280
+     "fiyat": 290
     }
    ],
    "cev": {
-    "en": "Mushroom Pilaki (cooked in olive oil)",
-    "de": "Pilz-Pilaki (in Olivenöl gegart)",
-    "fr": "Champignons pilaki (cuits à l'huile d'olive)"
+    "en": "Mutabal (smoky eggplant & yogurt dip)",
+    "de": "Mutabal (Auberginen-Joghurt-Dip)",
+    "fr": "Moutabal (purée d'aubergine fumée au yaourt)"
    },
    "yok": true
   },
@@ -3113,22 +3107,26 @@
    "fiyat": 0
   },
   {
-   "id": "ali-duman-sogusu",
+   "id": "mantar-pilaki-2",
    "kat": "meze",
-   "ad": "Ali Duman Söğüşü",
-   "tip": "kisi",
-   "fiyat": 200,
-   "icerikler": [
-    "Domates",
-    "Salatalık",
-    "Zeytin",
-    "Peynir"
+   "ad": "Mantar pilaki",
+   "tip": "boy",
+   "boylar": [
+    {
+     "ad": "Küçük",
+     "fiyat": 140
+    },
+    {
+     "ad": "Büyük",
+     "fiyat": 280
+    }
    ],
    "cev": {
-    "en": "Ali Duman Fresh Vegetable Platter",
-    "de": "Ali Duman Frisches Gemüse",
-    "fr": "Crudités Ali Duman"
-   }
+    "en": "Mushroom Pilaki (cooked in olive oil)",
+    "de": "Pilz-Pilaki (in Olivenöl gegart)",
+    "fr": "Champignons pilaki (cuits à l'huile d'olive)"
+   },
+   "yok": true
   },
   {
    "id": "kucuk-dil",
@@ -3154,6 +3152,24 @@
    "yok": true
   },
   {
+   "id": "ali-duman-sogusu",
+   "kat": "meze",
+   "ad": "Ali Duman Söğüşü",
+   "tip": "kisi",
+   "fiyat": 200,
+   "icerikler": [
+    "Domates",
+    "Salatalık",
+    "Zeytin",
+    "Peynir"
+   ],
+   "cev": {
+    "en": "Ali Duman Fresh Vegetable Platter",
+    "de": "Ali Duman Frisches Gemüse",
+    "fr": "Crudités Ali Duman"
+   }
+  },
+  {
    "id": "piyaz",
    "kat": "meze",
    "ad": "piyaz",
@@ -3170,23 +3186,6 @@
    ]
   },
   {
-   "id": "semiz-otu-salatasi",
-   "kat": "meze",
-   "ad": "semiz otu salatası",
-   "tip": "boy",
-   "boylar": [
-    {
-     "ad": "Küçük",
-     "fiyat": 140
-    },
-    {
-     "ad": "Büyük",
-     "fiyat": 280
-    }
-   ],
-   "yok": true
-  },
-  {
    "id": "kavurmali-yumurta",
    "kat": "kahvalti",
    "ad": "kavurmalı yumurta",
@@ -3201,9 +3200,9 @@
    "kgFiyat": 2300
   },
   {
-   "id": "feslegenli-izgara-peynir",
+   "id": "semiz-otu-salatasi",
    "kat": "meze",
-   "ad": "fesleğenli ızgara peynir",
+   "ad": "semiz otu salatası",
    "tip": "boy",
    "boylar": [
     {
@@ -3251,9 +3250,9 @@
    }
   },
   {
-   "id": "tekmil-fava",
+   "id": "feslegenli-izgara-peynir",
    "kat": "meze",
-   "ad": "Tekmil fava",
+   "ad": "fesleğenli ızgara peynir",
    "tip": "boy",
    "boylar": [
     {
@@ -3264,7 +3263,8 @@
      "ad": "Büyük",
      "fiyat": 280
     }
-   ]
+   ],
+   "yok": true
   },
   {
    "id": "hamsi-marin",
