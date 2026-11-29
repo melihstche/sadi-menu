@@ -1,5 +1,5 @@
 {
- "guncellendi": 1795972765683,
+ "guncellendi": 1795972771039,
  "kategoriler": [
   {
    "id": "kahvalti",
@@ -3346,26 +3346,25 @@
    "yok": true
   },
   {
-   "id": "muhrudar",
+   "id": "sade-fava",
    "kat": "meze",
-   "ad": "Mührüdar",
+   "ad": "Sade fava",
    "tip": "boy",
    "boylar": [
     {
      "ad": "Küçük",
-     "fiyat": 145
+     "fiyat": 140
     },
     {
      "ad": "Büyük",
-     "fiyat": 290
+     "fiyat": 280
     }
-   ],
-   "yok": true
+   ]
   },
   {
-   "id": "kereviz-tarator",
+   "id": "muhrudar",
    "kat": "meze",
-   "ad": "Kereviz tarator",
+   "ad": "Mührüdar",
    "tip": "boy",
    "boylar": [
     {
@@ -3395,20 +3394,21 @@
    "fiyat": 1750
   },
   {
-   "id": "sade-fava",
+   "id": "kereviz-tarator",
    "kat": "meze",
-   "ad": "Sade fava",
+   "ad": "Kereviz tarator",
    "tip": "boy",
    "boylar": [
     {
      "ad": "Küçük",
-     "fiyat": 140
+     "fiyat": 145
     },
     {
      "ad": "Büyük",
-     "fiyat": 280
+     "fiyat": 290
     }
-   ]
+   ],
+   "yok": true
   },
   {
    "id": "istanbul-salata",
