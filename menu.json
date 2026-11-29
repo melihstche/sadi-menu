@@ -1,5 +1,5 @@
 {
- "guncellendi": 1795972979559,
+ "guncellendi": 1795972984490,
  "kategoriler": [
   {
    "id": "kahvalti",
@@ -701,6 +701,22 @@
    }
   },
   {
+   "id": "tekmil-fava",
+   "kat": "meze",
+   "ad": "Tekmil fava",
+   "tip": "boy",
+   "boylar": [
+    {
+     "ad": "Küçük",
+     "fiyat": 140
+    },
+    {
+     "ad": "Büyük",
+     "fiyat": 280
+    }
+   ]
+  },
+  {
    "id": "antep",
    "kat": "meze",
    "ad": "Antep",
@@ -741,22 +757,6 @@
     "de": "Eingelegte Rote Bete",
     "fr": "Betteraves marinées"
    }
-  },
-  {
-   "id": "tekmil-fava",
-   "kat": "meze",
-   "ad": "Tekmil fava",
-   "tip": "boy",
-   "boylar": [
-    {
-     "ad": "Küçük",
-     "fiyat": 140
-    },
-    {
-     "ad": "Büyük",
-     "fiyat": 280
-    }
-   ]
   },
   {
    "id": "biber-tursusu",
