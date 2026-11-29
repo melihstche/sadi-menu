@@ -1,5 +1,5 @@
 {
- "guncellendi": 1795972798541,
+ "guncellendi": 1795972805499,
  "kategoriler": [
   {
    "id": "kahvalti",
@@ -2722,26 +2722,20 @@
    }
   },
   {
-   "id": "kopeoglu",
+   "id": "sade-fava",
    "kat": "meze",
-   "ad": "köpeoğlu",
+   "ad": "Sade fava",
    "tip": "boy",
    "boylar": [
     {
      "ad": "Küçük",
-     "fiyat": 145
+     "fiyat": 140
     },
     {
      "ad": "Büyük",
-     "fiyat": 290
+     "fiyat": 280
     }
-   ],
-   "cev": {
-    "en": "Köpoğlu (grilled eggplant & pepper with garlic yogurt)",
-    "de": "Köpoğlu (gegrillte Aubergine & Paprika mit Knoblauchjoghurt)",
-    "fr": "Köpoğlu (aubergine et poivron grillés au yaourt à l'ail)"
-   },
-   "yok": true
+   ]
   },
   {
    "id": "70-lik-teragold",
@@ -2811,6 +2805,35 @@
    }
   },
   {
+   "id": "kopeoglu",
+   "kat": "meze",
+   "ad": "köpeoğlu",
+   "tip": "boy",
+   "boylar": [
+    {
+     "ad": "Küçük",
+     "fiyat": 145
+    },
+    {
+     "ad": "Büyük",
+     "fiyat": 290
+    }
+   ],
+   "cev": {
+    "en": "Köpoğlu (grilled eggplant & pepper with garlic yogurt)",
+    "de": "Köpoğlu (gegrillte Aubergine & Paprika mit Knoblauchjoghurt)",
+    "fr": "Köpoğlu (aubergine et poivron grillés au yaourt à l'ail)"
+   },
+   "yok": true
+  },
+  {
+   "id": "angora-37-5",
+   "kat": "sarap",
+   "ad": "angora 37,5",
+   "tip": "adet",
+   "fiyat": 950
+  },
+  {
    "id": "eksili-biber",
    "kat": "meze",
    "ad": "ekşili biber",
@@ -2829,35 +2852,6 @@
     "en": "Peppers in Sour Sauce",
     "de": "Paprika in saurer Soße",
     "fr": "Poivrons à la sauce aigre"
-   },
-   "yok": true
-  },
-  {
-   "id": "angora-37-5",
-   "kat": "sarap",
-   "ad": "angora 37,5",
-   "tip": "adet",
-   "fiyat": 950
-  },
-  {
-   "id": "salatalik-bavyera",
-   "kat": "meze",
-   "ad": "salatalık bavyera",
-   "tip": "boy",
-   "boylar": [
-    {
-     "ad": "Küçük",
-     "fiyat": 140
-    },
-    {
-     "ad": "Büyük",
-     "fiyat": 280
-    }
-   ],
-   "cev": {
-    "en": "Bavarian-style Cucumber Salad",
-    "de": "Bayerischer Gurkensalat",
-    "fr": "Salade de concombre à la bavaroise"
    },
    "yok": true
   },
@@ -2925,6 +2919,28 @@
    }
   },
   {
+   "id": "salatalik-bavyera",
+   "kat": "meze",
+   "ad": "salatalık bavyera",
+   "tip": "boy",
+   "boylar": [
+    {
+     "ad": "Küçük",
+     "fiyat": 140
+    },
+    {
+     "ad": "Büyük",
+     "fiyat": 280
+    }
+   ],
+   "cev": {
+    "en": "Bavarian-style Cucumber Salad",
+    "de": "Bayerischer Gurkensalat",
+    "fr": "Salade de concombre à la bavaroise"
+   },
+   "yok": true
+  },
+  {
    "id": "midye-dolma",
    "kat": "meze",
    "ad": "Midye Dolma",
@@ -2936,22 +2952,6 @@
     "fr": "Moules farcies"
    },
    "yok": true
-  },
-  {
-   "id": "sade-fava",
-   "kat": "meze",
-   "ad": "Sade fava",
-   "tip": "boy",
-   "boylar": [
-    {
-     "ad": "Küçük",
-     "fiyat": 140
-    },
-    {
-     "ad": "Büyük",
-     "fiyat": 280
-    }
-   ]
   },
   {
    "id": "mutebbel",
