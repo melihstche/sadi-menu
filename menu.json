@@ -1,5 +1,5 @@
 {
- "guncellendi": 1795972790834,
+ "guncellendi": 1795972798541,
  "kategoriler": [
   {
    "id": "kahvalti",
@@ -2938,6 +2938,22 @@
    "yok": true
   },
   {
+   "id": "sade-fava",
+   "kat": "meze",
+   "ad": "Sade fava",
+   "tip": "boy",
+   "boylar": [
+    {
+     "ad": "Küçük",
+     "fiyat": 140
+    },
+    {
+     "ad": "Büyük",
+     "fiyat": 280
+    }
+   ]
+  },
+  {
    "id": "mutebbel",
    "kat": "meze",
    "ad": "Mütebbel",
@@ -2956,28 +2972,6 @@
     "en": "Mutabal (smoky eggplant & yogurt dip)",
     "de": "Mutabal (Auberginen-Joghurt-Dip)",
     "fr": "Moutabal (purée d'aubergine fumée au yaourt)"
-   },
-   "yok": true
-  },
-  {
-   "id": "mantar-pilaki-2",
-   "kat": "meze",
-   "ad": "Mantar pilaki",
-   "tip": "boy",
-   "boylar": [
-    {
-     "ad": "Küçük",
-     "fiyat": 140
-    },
-    {
-     "ad": "Büyük",
-     "fiyat": 280
-    }
-   ],
-   "cev": {
-    "en": "Mushroom Pilaki (cooked in olive oil)",
-    "de": "Pilz-Pilaki (in Olivenöl gegart)",
-    "fr": "Champignons pilaki (cuits à l'huile d'olive)"
    },
    "yok": true
   },
@@ -3017,9 +3011,9 @@
    }
   },
   {
-   "id": "sade-fava",
+   "id": "mantar-pilaki-2",
    "kat": "meze",
-   "ad": "Sade fava",
+   "ad": "Mantar pilaki",
    "tip": "boy",
    "boylar": [
     {
@@ -3030,7 +3024,13 @@
      "ad": "Büyük",
      "fiyat": 280
     }
-   ]
+   ],
+   "cev": {
+    "en": "Mushroom Pilaki (cooked in olive oil)",
+    "de": "Pilz-Pilaki (in Olivenöl gegart)",
+    "fr": "Champignons pilaki (cuits à l'huile d'olive)"
+   },
+   "yok": true
   },
   {
    "id": "sardalya-pilaki",
