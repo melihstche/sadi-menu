@@ -1,5 +1,5 @@
 {
- "guncellendi": 1795972897701,
+ "guncellendi": 1795972903477,
  "kategoriler": [
   {
    "id": "kahvalti",
@@ -3472,6 +3472,22 @@
    ]
   },
   {
+   "id": "tekmil-fava",
+   "kat": "meze",
+   "ad": "Tekmil fava",
+   "tip": "boy",
+   "boylar": [
+    {
+     "ad": "Küçük",
+     "fiyat": 140
+    },
+    {
+     "ad": "Büyük",
+     "fiyat": 280
+    }
+   ]
+  },
+  {
    "id": "kereviz-tarator-2",
    "kat": "meze",
    "ad": "Kereviz tarator",
@@ -3524,22 +3540,6 @@
     }
    ],
    "yok": true
-  },
-  {
-   "id": "tekmil-fava",
-   "kat": "meze",
-   "ad": "Tekmil fava",
-   "tip": "boy",
-   "boylar": [
-    {
-     "ad": "Küçük",
-     "fiyat": 140
-    },
-    {
-     "ad": "Büyük",
-     "fiyat": 280
-    }
-   ]
   },
   {
    "id": "kucuk-cam-i-e-salgam",
