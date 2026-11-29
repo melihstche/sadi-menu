@@ -1,5 +1,5 @@
 {
- "guncellendi": 1795972942473,
+ "guncellendi": 1795972957675,
  "kategoriler": [
   {
    "id": "kahvalti",
@@ -978,6 +978,22 @@
    }
   },
   {
+   "id": "tekmil-fava",
+   "kat": "meze",
+   "ad": "Tekmil fava",
+   "tip": "boy",
+   "boylar": [
+    {
+     "ad": "Küçük",
+     "fiyat": 140
+    },
+    {
+     "ad": "Büyük",
+     "fiyat": 280
+    }
+   ]
+  },
+  {
    "id": "sogan-ruyasi",
    "kat": "meze",
    "ad": "Soğan Rüyası",
@@ -1060,27 +1076,6 @@
     "en": "Wild Herb Plate",
     "de": "Wildkräuterteller",
     "fr": "Assiette d'herbes sauvages"
-   }
-  },
-  {
-   "id": "suzme-yogurt",
-   "kat": "meze",
-   "ad": "Süzme Yoğurt",
-   "tip": "boy",
-   "boylar": [
-    {
-     "ad": "Küçük",
-     "fiyat": 140
-    },
-    {
-     "ad": "Büyük",
-     "fiyat": 280
-    }
-   ],
-   "cev": {
-    "en": "Strained Yogurt",
-    "de": "Abgetropfter Joghurt",
-    "fr": "Yaourt égoutté"
    }
   },
   {
@@ -2529,24 +2524,24 @@
    }
   },
   {
-   "id": "tortu",
+   "id": "suzme-yogurt",
    "kat": "meze",
-   "ad": "Tortu",
+   "ad": "Süzme Yoğurt",
    "tip": "boy",
    "boylar": [
     {
      "ad": "Küçük",
-     "fiyat": 170
+     "fiyat": 140
     },
     {
      "ad": "Büyük",
-     "fiyat": 340
+     "fiyat": 280
     }
    ],
-   "aciklamaCev": {
-    "en": "Made only by slow-cooking milk cream over a wood fire.",
-    "de": "Entsteht ausschließlich durch das langsame Kochen von Milchrahm auf Holzfeuer.",
-    "fr": "Obtenue uniquement en cuisant la crème du lait au feu de bois."
+   "cev": {
+    "en": "Strained Yogurt",
+    "de": "Abgetropfter Joghurt",
+    "fr": "Yaourt égoutté"
    }
   },
   {
@@ -2659,26 +2654,25 @@
    "fiyat": 2450
   },
   {
-   "id": "semiz-otu",
+   "id": "tortu",
    "kat": "meze",
-   "ad": "semiz otu",
+   "ad": "Tortu",
    "tip": "boy",
    "boylar": [
     {
      "ad": "Küçük",
-     "fiyat": 145
+     "fiyat": 170
     },
     {
      "ad": "Büyük",
-     "fiyat": 290
+     "fiyat": 340
     }
    ],
-   "cev": {
-    "en": "Purslane",
-    "de": "Portulak",
-    "fr": "Pourpier"
-   },
-   "yok": true
+   "aciklamaCev": {
+    "en": "Made only by slow-cooking milk cream over a wood fire.",
+    "de": "Entsteht ausschließlich durch das langsame Kochen von Milchrahm auf Holzfeuer.",
+    "fr": "Obtenue uniquement en cuisant la crème du lait au feu de bois."
+   }
   },
   {
    "id": "omlet",
@@ -2717,25 +2711,26 @@
    }
   },
   {
-   "id": "ordovr-tabagi",
+   "id": "semiz-otu",
    "kat": "meze",
-   "ad": "Ordövr Tabağı",
+   "ad": "semiz otu",
    "tip": "boy",
    "boylar": [
     {
      "ad": "Küçük",
-     "fiyat": 450
+     "fiyat": 145
     },
     {
      "ad": "Büyük",
-     "fiyat": 700
+     "fiyat": 290
     }
    ],
    "cev": {
-    "en": "Hors d'Oeuvre Platter",
-    "de": "Vorspeisenteller",
-    "fr": "Assiette d'hors-d'œuvre"
-   }
+    "en": "Purslane",
+    "de": "Portulak",
+    "fr": "Pourpier"
+   },
+   "yok": true
   },
   {
    "id": "70-lik-teragold",
@@ -2805,20 +2800,25 @@
    }
   },
   {
-   "id": "tekmil-fava",
+   "id": "ordovr-tabagi",
    "kat": "meze",
-   "ad": "Tekmil fava",
+   "ad": "Ordövr Tabağı",
    "tip": "boy",
    "boylar": [
     {
      "ad": "Küçük",
-     "fiyat": 140
+     "fiyat": 450
     },
     {
      "ad": "Büyük",
-     "fiyat": 280
+     "fiyat": 700
     }
-   ]
+   ],
+   "cev": {
+    "en": "Hors d'Oeuvre Platter",
+    "de": "Vorspeisenteller",
+    "fr": "Assiette d'hors-d'œuvre"
+   }
   },
   {
    "id": "angora-37-5",
