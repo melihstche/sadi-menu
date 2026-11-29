@@ -1,5 +1,5 @@
 {
- "guncellendi": 1795972805499,
+ "guncellendi": 1795972811246,
  "kategoriler": [
   {
    "id": "kahvalti",
@@ -1068,25 +1068,20 @@
    }
   },
   {
-   "id": "tortu",
+   "id": "sade-fava",
    "kat": "meze",
-   "ad": "Tortu",
+   "ad": "Sade fava",
    "tip": "boy",
    "boylar": [
     {
      "ad": "Küçük",
-     "fiyat": 170
+     "fiyat": 140
     },
     {
      "ad": "Büyük",
-     "fiyat": 340
+     "fiyat": 280
     }
-   ],
-   "aciklamaCev": {
-    "en": "Made only by slow-cooking milk cream over a wood fire.",
-    "de": "Entsteht ausschließlich durch das langsame Kochen von Milchrahm auf Holzfeuer.",
-    "fr": "Obtenue uniquement en cuisant la crème du lait au feu de bois."
-   }
+   ]
   },
   {
    "id": "meyve",
@@ -2534,26 +2529,25 @@
    }
   },
   {
-   "id": "semiz-otu",
+   "id": "tortu",
    "kat": "meze",
-   "ad": "semiz otu",
+   "ad": "Tortu",
    "tip": "boy",
    "boylar": [
     {
      "ad": "Küçük",
-     "fiyat": 145
+     "fiyat": 170
     },
     {
      "ad": "Büyük",
-     "fiyat": 290
+     "fiyat": 340
     }
    ],
-   "cev": {
-    "en": "Purslane",
-    "de": "Portulak",
-    "fr": "Pourpier"
-   },
-   "yok": true
+   "aciklamaCev": {
+    "en": "Made only by slow-cooking milk cream over a wood fire.",
+    "de": "Entsteht ausschließlich durch das langsame Kochen von Milchrahm auf Holzfeuer.",
+    "fr": "Obtenue uniquement en cuisant la crème du lait au feu de bois."
+   }
   },
   {
    "id": "kizartma",
@@ -2665,25 +2659,26 @@
    "fiyat": 2450
   },
   {
-   "id": "ordovr-tabagi",
+   "id": "semiz-otu",
    "kat": "meze",
-   "ad": "Ordövr Tabağı",
+   "ad": "semiz otu",
    "tip": "boy",
    "boylar": [
     {
      "ad": "Küçük",
-     "fiyat": 450
+     "fiyat": 145
     },
     {
      "ad": "Büyük",
-     "fiyat": 700
+     "fiyat": 290
     }
    ],
    "cev": {
-    "en": "Hors d'Oeuvre Platter",
-    "de": "Vorspeisenteller",
-    "fr": "Assiette d'hors-d'œuvre"
-   }
+    "en": "Purslane",
+    "de": "Portulak",
+    "fr": "Pourpier"
+   },
+   "yok": true
   },
   {
    "id": "omlet",
@@ -2722,20 +2717,25 @@
    }
   },
   {
-   "id": "sade-fava",
+   "id": "ordovr-tabagi",
    "kat": "meze",
-   "ad": "Sade fava",
+   "ad": "Ordövr Tabağı",
    "tip": "boy",
    "boylar": [
     {
      "ad": "Küçük",
-     "fiyat": 140
+     "fiyat": 450
     },
     {
      "ad": "Büyük",
-     "fiyat": 280
+     "fiyat": 700
     }
-   ]
+   ],
+   "cev": {
+    "en": "Hors d'Oeuvre Platter",
+    "de": "Vorspeisenteller",
+    "fr": "Assiette d'hors-d'œuvre"
+   }
   },
   {
    "id": "70-lik-teragold",
