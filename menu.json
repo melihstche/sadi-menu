@@ -1,5 +1,5 @@
 {
- "guncellendi": 1795972820226,
+ "guncellendi": 1795972826590,
  "kategoriler": [
   {
    "id": "kahvalti",
@@ -920,6 +920,22 @@
    "yok": true
   },
   {
+   "id": "sade-fava",
+   "kat": "meze",
+   "ad": "Sade fava",
+   "tip": "boy",
+   "boylar": [
+    {
+     "ad": "Küçük",
+     "fiyat": 140
+    },
+    {
+     "ad": "Büyük",
+     "fiyat": 280
+    }
+   ]
+  },
+  {
    "id": "koz-patlican",
    "kat": "meze",
    "ad": "Köz Patlıcan",
@@ -982,22 +998,6 @@
     "fr": "Rêve d'oignon"
    },
    "yok": true
-  },
-  {
-   "id": "sade-fava",
-   "kat": "meze",
-   "ad": "Sade fava",
-   "tip": "boy",
-   "boylar": [
-    {
-     "ad": "Küçük",
-     "fiyat": 140
-    },
-    {
-     "ad": "Büyük",
-     "fiyat": 280
-    }
-   ]
   },
   {
    "id": "humus",
