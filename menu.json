@@ -1,5 +1,5 @@
 {
- "guncellendi": 1795972874183,
+ "guncellendi": 1795972897701,
  "kategoriler": [
   {
    "id": "kahvalti",
@@ -3526,9 +3526,9 @@
    "yok": true
   },
   {
-   "id": "turkmen-dudugu",
+   "id": "tekmil-fava",
    "kat": "meze",
-   "ad": "türkmen düdüğü",
+   "ad": "Tekmil fava",
    "tip": "boy",
    "boylar": [
     {
@@ -3556,9 +3556,9 @@
    "fiyat": 260
   },
   {
-   "id": "turp-otu",
+   "id": "turkmen-dudugu",
    "kat": "meze",
-   "ad": "turp otu",
+   "ad": "türkmen düdüğü",
    "tip": "boy",
    "boylar": [
     {
@@ -3572,9 +3572,9 @@
    ]
   },
   {
-   "id": "tekmil-fava",
+   "id": "turp-otu",
    "kat": "meze",
-   "ad": "Tekmil fava",
+   "ad": "turp otu",
    "tip": "boy",
    "boylar": [
     {
