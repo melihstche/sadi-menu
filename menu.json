@@ -1,5 +1,5 @@
 {
- "guncellendi": 1795972991315,
+ "guncellendi": 1795973006736,
  "kategoriler": [
   {
    "id": "kahvalti",
@@ -528,6 +528,22 @@
    }
   },
   {
+   "id": "tekmil-fava",
+   "kat": "meze",
+   "ad": "Tekmil fava",
+   "tip": "boy",
+   "boylar": [
+    {
+     "ad": "Küçük",
+     "fiyat": 140
+    },
+    {
+     "ad": "Büyük",
+     "fiyat": 280
+    }
+   ]
+  },
+  {
    "id": "sade-fava",
    "kat": "meze",
    "ad": "Sade fava",
@@ -675,22 +691,6 @@
     "de": "Käse",
     "fr": "Fromage"
    }
-  },
-  {
-   "id": "tekmil-fava",
-   "kat": "meze",
-   "ad": "Tekmil fava",
-   "tip": "boy",
-   "boylar": [
-    {
-     "ad": "Küçük",
-     "fiyat": 140
-    },
-    {
-     "ad": "Büyük",
-     "fiyat": 280
-    }
-   ]
   },
   {
    "id": "kavun",
