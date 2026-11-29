@@ -1,5 +1,5 @@
 {
- "guncellendi": 1795964543320,
+ "guncellendi": 1795972753545,
  "kategoriler": [
   {
    "id": "kahvalti",
@@ -3526,9 +3526,9 @@
    ]
   },
   {
-   "id": "turp-otu",
+   "id": "sade-fava",
    "kat": "meze",
-   "ad": "turp otu",
+   "ad": "Sade fava",
    "tip": "boy",
    "boylar": [
     {
@@ -3556,9 +3556,9 @@
    "fiyat": 260
   },
   {
-   "id": "tekmil-fava",
+   "id": "turp-otu",
    "kat": "meze",
-   "ad": "Tekmil fava",
+   "ad": "turp otu",
    "tip": "boy",
    "boylar": [
     {
@@ -3572,9 +3572,9 @@
    ]
   },
   {
-   "id": "sade-fava",
+   "id": "tekmil-fava",
    "kat": "meze",
-   "ad": "Sade fava",
+   "ad": "Tekmil fava",
    "tip": "boy",
    "boylar": [
     {
