@@ -1,5 +1,5 @@
 {
- "guncellendi": 1795883107689,
+ "guncellendi": 1795942527611,
  "kategoriler": [
   {
    "id": "kahvalti",
@@ -1710,7 +1710,7 @@
    "kat": "icecek",
    "ad": "Büyük Şalgam",
    "tip": "adet",
-   "fiyat": 230,
+   "fiyat": 220,
    "cev": {
     "en": "Şalgam (large)",
     "de": "Şalgam (groß)",
@@ -3562,6 +3562,13 @@
      "fiyat": 280
     }
    ]
+  },
+  {
+   "id": "kucuk-cam-i-e-salgam",
+   "kat": "icecek",
+   "ad": "Küçük Cam Șișe Şalgam",
+   "tip": "adet",
+   "fiyat": 140
   }
  ],
  "boyCev": {
