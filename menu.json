@@ -1,5 +1,5 @@
 {
- "guncellendi": 1795972777117,
+ "guncellendi": 1795972782638,
  "kategoriler": [
   {
    "id": "kahvalti",
@@ -3202,21 +3202,20 @@
    "kgFiyat": 2300
   },
   {
-   "id": "hamsi-marin",
+   "id": "sade-fava",
    "kat": "meze",
-   "ad": "hamsi marin",
+   "ad": "Sade fava",
    "tip": "boy",
    "boylar": [
     {
      "ad": "Küçük",
-     "fiyat": 200
+     "fiyat": 140
     },
     {
      "ad": "Büyük",
-     "fiyat": 400
+     "fiyat": 280
     }
-   ],
-   "yok": true
+   ]
   },
   {
    "id": "pasta",
@@ -3252,9 +3251,9 @@
    }
   },
   {
-   "id": "subye-yumurtasi",
+   "id": "hamsi-marin",
    "kat": "meze",
-   "ad": "sübye yumurtası",
+   "ad": "hamsi marin",
    "tip": "boy",
    "boylar": [
     {
@@ -3269,18 +3268,18 @@
    "yok": true
   },
   {
-   "id": "koz-biber",
+   "id": "subye-yumurtasi",
    "kat": "meze",
-   "ad": "köz biber",
+   "ad": "sübye yumurtası",
    "tip": "boy",
    "boylar": [
     {
      "ad": "Küçük",
-     "fiyat": 140
+     "fiyat": 200
     },
     {
      "ad": "Büyük",
-     "fiyat": 280
+     "fiyat": 400
     }
    ],
    "yok": true
@@ -3305,9 +3304,9 @@
    ]
   },
   {
-   "id": "sade-fava",
+   "id": "koz-biber",
    "kat": "meze",
-   "ad": "Sade fava",
+   "ad": "köz biber",
    "tip": "boy",
    "boylar": [
     {
@@ -3318,7 +3317,8 @@
      "ad": "Büyük",
      "fiyat": 280
     }
-   ]
+   ],
+   "yok": true
   },
   {
    "id": "palamut-buglama",
