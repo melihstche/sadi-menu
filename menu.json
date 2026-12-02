@@ -1,5 +1,5 @@
 {
- "guncellendi": 1796219667200,
+ "guncellendi": 1796219679422,
  "kategoriler": [
   {
    "id": "kahvalti",
@@ -3249,7 +3249,8 @@
     "en": "Bonito",
     "de": "Bonito",
     "fr": "Bonite"
-   }
+   },
+   "yok": true
   },
   {
    "id": "feslegenli-izgara-peynir",
