@@ -1,5 +1,5 @@
 {
- "guncellendi": 1796219518744,
+ "guncellendi": 1796219529737,
  "kategoriler": [
   {
    "id": "kahvalti",
@@ -1035,7 +1035,8 @@
     "en": "Hummus",
     "de": "Hummus",
     "fr": "Houmous"
-   }
+   },
+   "yok": true
   },
   {
    "id": "yogurtlu-patlican-atom",
