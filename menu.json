@@ -1,5 +1,5 @@
 {
- "guncellendi": 1796219679422,
+ "guncellendi": 1796219686766,
  "kategoriler": [
   {
    "id": "kahvalti",
@@ -3327,7 +3327,8 @@
    "kat": "balik",
    "ad": "palamut buğlama",
    "tip": "porsiyon",
-   "fiyat": 500
+   "fiyat": 500,
+   "yok": true
   },
   {
    "id": "koz-biber",
