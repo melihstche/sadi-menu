@@ -1,5 +1,5 @@
 {
- "guncellendi": 1796219547157,
+ "guncellendi": 1796219572014,
  "kategoriler": [
   {
    "id": "kahvalti",
@@ -3485,8 +3485,7 @@
    "kat": "meze",
    "ad": "Karnıbahar salatası",
    "tip": "porsiyon",
-   "fiyat": 280,
-   "yok": true
+   "fiyat": 280
   },
   {
    "id": "kereviz-tarator-2",
