@@ -1,5 +1,5 @@
 {
- "guncellendi": 1796219686766,
+ "guncellendi": 1797007003591,
  "kategoriler": [
   {
    "id": "kahvalti",
@@ -3590,6 +3590,13 @@
     }
    ],
    "yok": true
+  },
+  {
+   "id": "deniz-urunleri-salatasi",
+   "kat": "meze",
+   "ad": "Deniz ürünleri salatası",
+   "tip": "porsiyon",
+   "fiyat": 450
   }
  ],
  "boyCev": {
