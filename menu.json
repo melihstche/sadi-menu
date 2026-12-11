@@ -1,5 +1,5 @@
 {
- "guncellendi": 1797007029684,
+ "guncellendi": 1797007051462,
  "kategoriler": [
   {
    "id": "kahvalti",
@@ -3604,6 +3604,13 @@
    "ad": "Torik lakerda",
    "tip": "porsiyon",
    "fiyat": 500
+  },
+  {
+   "id": "ciroz",
+   "kat": "meze",
+   "ad": "Çiroz",
+   "tip": "porsiyon",
+   "fiyat": 450
   }
  ],
  "boyCev": {
