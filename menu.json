@@ -1,5 +1,5 @@
 {
- "guncellendi": 1797007003591,
+ "guncellendi": 1797007029684,
  "kategoriler": [
   {
    "id": "kahvalti",
@@ -3597,6 +3597,13 @@
    "ad": "Deniz ürünleri salatası",
    "tip": "porsiyon",
    "fiyat": 450
+  },
+  {
+   "id": "torik-lakerda",
+   "kat": "meze",
+   "ad": "Torik lakerda",
+   "tip": "porsiyon",
+   "fiyat": 500
   }
  ],
  "boyCev": {
