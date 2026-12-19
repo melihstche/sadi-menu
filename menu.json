@@ -1,5 +1,5 @@
 {
- "guncellendi": 1797697253376,
+ "guncellendi": 1797707095361,
  "kategoriler": [
   {
    "id": "kahvalti",
@@ -3603,6 +3603,13 @@
    "ad": "büyük dil",
    "tip": "gram",
    "kgFiyat": 3000
+  },
+  {
+   "id": "duble-patates",
+   "kat": "arasicak",
+   "ad": "Duble Patates",
+   "tip": "porsiyon",
+   "fiyat": 500
   }
  ],
  "boyCev": {
