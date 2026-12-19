@@ -1,5 +1,5 @@
 {
- "guncellendi": 1797591706002,
+ "guncellendi": 1797697235608,
  "kategoriler": [
   {
    "id": "kahvalti",
@@ -3609,6 +3609,13 @@
    "ad": "uskumru füme",
    "tip": "porsiyon",
    "fiyat": 450
+  },
+  {
+   "id": "buyuk-dil",
+   "kat": "balik",
+   "ad": "büyük dil",
+   "tip": "gram",
+   "kgFiyat": 3000
   }
  ],
  "boyCev": {
