@@ -1,5 +1,5 @@
 {
- "guncellendi": 1797697235608,
+ "guncellendi": 1797697253376,
  "kategoriler": [
   {
    "id": "kahvalti",
@@ -348,19 +348,6 @@
     "de": "Gözleme (gefülltes Fladenbrot)",
     "fr": "Gözleme (galette farcie)"
    }
-  },
-  {
-   "id": "dil",
-   "kat": "balik",
-   "ad": "büyük dil",
-   "tip": "gram",
-   "kgFiyat": 3000,
-   "cev": {
-    "en": "Sole",
-    "de": "Seezunge",
-    "fr": "Sole"
-   },
-   "yok": true
   },
   {
    "id": "sardalya",
