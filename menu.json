@@ -1,5 +1,5 @@
 {
- "guncellendi": 1797707095361,
+ "guncellendi": 1798322904631,
  "kategoriler": [
   {
    "id": "kahvalti",
@@ -114,7 +114,7 @@
    "kat": "kahvalti",
    "ad": "Kahvaltı",
    "tip": "kisi",
-   "fiyat": 650,
+   "fiyat": 700,
    "cev": {
     "en": "Breakfast (per person)",
     "de": "Frühstück (pro Person)",
@@ -198,7 +198,7 @@
    "kat": "kahvalti",
    "ad": "Tortu",
    "tip": "adet",
-   "fiyat": 150,
+   "fiyat": 200,
    "aciklamaCev": {
     "en": "Made only by slow-cooking milk cream over a wood fire.",
     "de": "Entsteht ausschließlich durch das langsame Kochen von Milchrahm auf Holzfeuer.",
@@ -258,7 +258,7 @@
    "kat": "kahvalti",
    "ad": "Tortulu Yumurta",
    "tip": "porsiyon",
-   "fiyat": 400,
+   "fiyat": 430,
    "cev": {
     "en": "Eggs with Tortu",
     "de": "Eier mit Tortu",
@@ -342,7 +342,7 @@
    "kat": "kahvalti",
    "ad": "Gözleme",
    "tip": "adet",
-   "fiyat": 250,
+   "fiyat": 275,
    "cev": {
     "en": "Gözleme (stuffed flatbread)",
     "de": "Gözleme (gefülltes Fladenbrot)",
@@ -402,7 +402,7 @@
    "kat": "arasicak",
    "ad": "Karides",
    "tip": "porsiyon",
-   "fiyat": 900,
+   "fiyat": 950,
    "icerikler": [
     "Kaşarlı",
     "Acılı"
@@ -418,7 +418,7 @@
    "kat": "arasicak",
    "ad": "Sübye",
    "tip": "porsiyon",
-   "fiyat": 700,
+   "fiyat": 750,
    "cev": {
     "en": "Cuttlefish",
     "de": "Sepia",
@@ -430,7 +430,7 @@
    "kat": "arasicak",
    "ad": "Çimçim",
    "tip": "porsiyon",
-   "fiyat": 700,
+   "fiyat": 750,
    "icerikler": [
     "Kaşarlı",
     "Acılı"
@@ -471,7 +471,7 @@
    "kat": "arasicak",
    "ad": "Ahtapot Güveç",
    "tip": "porsiyon",
-   "fiyat": 900,
+   "fiyat": 1000,
    "cev": {
     "en": "Octopus Casserole",
     "de": "Oktopus-Cassolette",
@@ -522,11 +522,11 @@
    "boylar": [
     {
      "ad": "Küçük",
-     "fiyat": 145
+     "fiyat": 150
     },
     {
      "ad": "Büyük",
-     "fiyat": 290
+     "fiyat": 300
     }
    ],
    "cev": {
@@ -543,11 +543,11 @@
    "boylar": [
     {
      "ad": "Küçük",
-     "fiyat": 145
+     "fiyat": 150
     },
     {
      "ad": "Büyük",
-     "fiyat": 290
+     "fiyat": 300
     }
    ],
    "cev": {
@@ -564,11 +564,11 @@
    "boylar": [
     {
      "ad": "Küçük",
-     "fiyat": 140
+     "fiyat": 150
     },
     {
      "ad": "Büyük",
-     "fiyat": 280
+     "fiyat": 300
     }
    ]
   },
@@ -580,11 +580,11 @@
    "boylar": [
     {
      "ad": "Küçük",
-     "fiyat": 140
+     "fiyat": 150
     },
     {
      "ad": "Büyük",
-     "fiyat": 280
+     "fiyat": 300
     }
    ]
   },
@@ -596,11 +596,11 @@
    "boylar": [
     {
      "ad": "Küçük",
-     "fiyat": 145
+     "fiyat": 150
     },
     {
      "ad": "Büyük",
-     "fiyat": 290
+     "fiyat": 300
     }
    ],
    "cev": {
@@ -617,11 +617,11 @@
    "boylar": [
     {
      "ad": "Küçük",
-     "fiyat": 140
+     "fiyat": 150
     },
     {
      "ad": "Büyük",
-     "fiyat": 280
+     "fiyat": 300
     }
    ],
    "cev": {
@@ -638,11 +638,11 @@
    "boylar": [
     {
      "ad": "Küçük",
-     "fiyat": 145
+     "fiyat": 150
     },
     {
      "ad": "Büyük",
-     "fiyat": 290
+     "fiyat": 300
     }
    ],
    "cev": {
@@ -659,11 +659,11 @@
    "boylar": [
     {
      "ad": "Küçük",
-     "fiyat": 145
+     "fiyat": 150
     },
     {
      "ad": "Büyük",
-     "fiyat": 290
+     "fiyat": 300
     }
    ]
   },
@@ -711,11 +711,11 @@
    "boylar": [
     {
      "ad": "Küçük",
-     "fiyat": 145
+     "fiyat": 150
     },
     {
      "ad": "Büyük",
-     "fiyat": 290
+     "fiyat": 300
     }
    ],
    "cev": {
@@ -732,11 +732,11 @@
    "boylar": [
     {
      "ad": "Küçük",
-     "fiyat": 145
+     "fiyat": 150
     },
     {
      "ad": "Büyük",
-     "fiyat": 290
+     "fiyat": 300
     }
    ],
    "cev": {
@@ -753,11 +753,11 @@
    "boylar": [
     {
      "ad": "Küçük",
-     "fiyat": 140
+     "fiyat": 150
     },
     {
      "ad": "Büyük",
-     "fiyat": 280
+     "fiyat": 300
     }
    ],
    "cev": {
@@ -775,11 +775,11 @@
    "boylar": [
     {
      "ad": "Küçük",
-     "fiyat": 140
+     "fiyat": 150
     },
     {
      "ad": "Büyük",
-     "fiyat": 280
+     "fiyat": 300
     }
    ],
    "cev": {
@@ -797,11 +797,11 @@
    "boylar": [
     {
      "ad": "Küçük",
-     "fiyat": 140
+     "fiyat": 150
     },
     {
      "ad": "Büyük",
-     "fiyat": 280
+     "fiyat": 300
     }
    ],
    "cev": {
@@ -818,11 +818,11 @@
    "boylar": [
     {
      "ad": "Küçük",
-     "fiyat": 145
+     "fiyat": 150
     },
     {
      "ad": "Büyük",
-     "fiyat": 290
+     "fiyat": 300
     }
    ],
    "cev": {
@@ -839,11 +839,11 @@
    "boylar": [
     {
      "ad": "Küçük",
-     "fiyat": 145
+     "fiyat": 150
     },
     {
      "ad": "Büyük",
-     "fiyat": 290
+     "fiyat": 300
     }
    ],
    "cev": {
@@ -860,11 +860,11 @@
    "boylar": [
     {
      "ad": "Küçük",
-     "fiyat": 140
+     "fiyat": 150
     },
     {
      "ad": "Büyük",
-     "fiyat": 280
+     "fiyat": 300
     }
    ],
    "cev": {
@@ -881,11 +881,11 @@
    "boylar": [
     {
      "ad": "Küçük",
-     "fiyat": 140
+     "fiyat": 150
     },
     {
      "ad": "Büyük",
-     "fiyat": 280
+     "fiyat": 300
     }
    ],
    "cev": {
@@ -902,11 +902,11 @@
    "boylar": [
     {
      "ad": "Küçük",
-     "fiyat": 140
+     "fiyat": 150
     },
     {
      "ad": "Büyük",
-     "fiyat": 290
+     "fiyat": 300
     }
    ],
    "cev": {
@@ -924,11 +924,11 @@
    "boylar": [
     {
      "ad": "Küçük",
-     "fiyat": 140
+     "fiyat": 150
     },
     {
      "ad": "Büyük",
-     "fiyat": 280
+     "fiyat": 300
     }
    ],
    "cev": {
@@ -946,11 +946,11 @@
    "boylar": [
     {
      "ad": "Küçük",
-     "fiyat": 140
+     "fiyat": 150
     },
     {
      "ad": "Büyük",
-     "fiyat": 280
+     "fiyat": 300
     }
    ],
    "cev": {
@@ -967,11 +967,11 @@
    "boylar": [
     {
      "ad": "Küçük",
-     "fiyat": 145
+     "fiyat": 150
     },
     {
      "ad": "Büyük",
-     "fiyat": 290
+     "fiyat": 300
     }
    ],
    "cev": {
@@ -988,11 +988,11 @@
    "boylar": [
     {
      "ad": "Küçük",
-     "fiyat": 140
+     "fiyat": 150
     },
     {
      "ad": "Büyük",
-     "fiyat": 280
+     "fiyat": 300
     }
    ],
    "cev": {
@@ -1010,11 +1010,11 @@
    "boylar": [
     {
      "ad": "Küçük",
-     "fiyat": 140
+     "fiyat": 150
     },
     {
      "ad": "Büyük",
-     "fiyat": 280
+     "fiyat": 300
     }
    ],
    "cev": {
@@ -1053,11 +1053,11 @@
    "boylar": [
     {
      "ad": "Küçük",
-     "fiyat": 140
+     "fiyat": 150
     },
     {
      "ad": "Büyük",
-     "fiyat": 280
+     "fiyat": 300
     }
    ],
    "cev": {
@@ -1084,8 +1084,8 @@
    "kat": "etler",
    "ad": "Pirzola",
    "tip": "porsiyon",
-   "fiyat": 950,
-   "adetFiyat": 230,
+   "fiyat": 1000,
+   "adetFiyat": 250,
    "cev": {
     "en": "Lamb Chops",
     "de": "Lammkoteletts",
@@ -1097,8 +1097,8 @@
    "kat": "etler",
    "ad": "Kuzu Şiş",
    "tip": "porsiyon",
-   "fiyat": 750,
-   "adetFiyat": 190,
+   "fiyat": 800,
+   "adetFiyat": 200,
    "cev": {
     "en": "Lamb Skewer",
     "de": "Lammspieß",
@@ -1123,7 +1123,7 @@
    "kat": "etler",
    "ad": "Köfte",
    "tip": "porsiyon",
-   "fiyat": 550,
+   "fiyat": 600,
    "adetFiyat": 80,
    "cev": {
     "en": "Meatballs",
@@ -1136,8 +1136,8 @@
    "kat": "etler",
    "ad": "Kanat",
    "tip": "porsiyon",
-   "fiyat": 500,
-   "adetFiyat": 65,
+   "fiyat": 550,
+   "adetFiyat": 75,
    "cev": {
     "en": "Chicken Wings",
     "de": "Hähnchenflügel",
@@ -1161,7 +1161,7 @@
    "kat": "etler",
    "ad": "Full Karışık",
    "tip": "porsiyon",
-   "fiyat": 850,
+   "fiyat": 875,
    "aciklama": "1 Pirzola + 1 Tavuk Şiş + 1 Kuzu Şiş + 2 Köfte",
    "cev": {
     "en": "Full Mixed Grill",
@@ -1704,133 +1704,133 @@
    "kat": "bira",
    "ad": "Tuborg",
    "tip": "adet",
-   "fiyat": 275
+   "fiyat": 295
   },
   {
    "id": "carlsberg",
    "kat": "bira",
    "ad": "Carlsberg",
    "tip": "adet",
-   "fiyat": 275
+   "fiyat": 305
   },
   {
    "id": "carlsberg-luna",
    "kat": "bira",
    "ad": "Carlsberg Luna",
    "tip": "adet",
-   "fiyat": 275
+   "fiyat": 300
   },
   {
    "id": "efes-malt",
    "kat": "bira",
    "ad": "Efes Malt",
    "tip": "adet",
-   "fiyat": 275
+   "fiyat": 295
   },
   {
    "id": "bud",
    "kat": "bira",
    "ad": "Bud",
    "tip": "adet",
-   "fiyat": 300
+   "fiyat": 330
   },
   {
    "id": "corona",
    "kat": "bira",
    "ad": "Corona",
    "tip": "adet",
-   "fiyat": 320
+   "fiyat": 390
   },
   {
    "id": "miller",
    "kat": "bira",
    "ad": "Miller",
    "tip": "adet",
-   "fiyat": 275
+   "fiyat": 295
   },
   {
    "id": "stella",
    "kat": "bira",
    "ad": "Stella",
    "tip": "adet",
-   "fiyat": 290
+   "fiyat": 320
   },
   {
    "id": "becks",
    "kat": "bira",
    "ad": "Becks",
    "tip": "adet",
-   "fiyat": 290
+   "fiyat": 320
   },
   {
    "id": "bomonti",
    "kat": "bira",
    "ad": "Bomonti",
    "tip": "adet",
-   "fiyat": 280
+   "fiyat": 305
   },
   {
    "id": "efes-tombul",
    "kat": "bira",
    "ad": "Efes Tombul",
    "tip": "adet",
-   "fiyat": 275
+   "fiyat": 295
   },
   {
    "id": "serce",
    "kat": "bira",
    "ad": "Serçe (Efes Ufak)",
    "tip": "adet",
-   "fiyat": 220
+   "fiyat": 235
   },
   {
    "id": "blanc",
    "kat": "bira",
    "ad": "Blanc",
    "tip": "adet",
-   "fiyat": 275
+   "fiyat": 295
   },
   {
    "id": "desperados",
    "kat": "bira",
    "ad": "Desperados",
    "tip": "adet",
-   "fiyat": 350
+   "fiyat": 400
   },
   {
    "id": "sol",
    "kat": "bira",
    "ad": "Sol",
    "tip": "adet",
-   "fiyat": 310
+   "fiyat": 360
   },
   {
    "id": "tuborg-smooth",
    "kat": "bira",
    "ad": "Tuborg Smooth",
    "tip": "adet",
-   "fiyat": 275
+   "fiyat": 295
   },
   {
    "id": "tuborg-ice",
    "kat": "bira",
    "ad": "Tuborg Ice",
    "tip": "adet",
-   "fiyat": 275
+   "fiyat": 295
   },
   {
    "id": "weihenstephaner",
    "kat": "bira",
    "ad": "Weihenstephaner",
    "tip": "adet",
-   "fiyat": 320
+   "fiyat": 370
   },
   {
    "id": "vitus",
    "kat": "bira",
    "ad": "Vitus",
    "tip": "adet",
-   "fiyat": 380
+   "fiyat": 440
   },
   {
    "id": "budweiser",
@@ -1851,7 +1851,7 @@
    "kat": "bira",
    "ad": "Efes Glutensiz",
    "tip": "adet",
-   "fiyat": 320
+   "fiyat": 370
   },
   {
    "id": "blue-moon",
@@ -1872,42 +1872,35 @@
    "kat": "bira",
    "ad": "Efes +1",
    "tip": "adet",
-   "fiyat": 275
+   "fiyat": 295
   },
   {
    "id": "efes-ozel-seri",
    "kat": "bira",
    "ad": "Efes Özel Seri",
    "tip": "adet",
-   "fiyat": 275
+   "fiyat": 295
   },
   {
    "id": "belfast",
    "kat": "bira",
    "ad": "Belfast",
    "tip": "adet",
-   "fiyat": 275
+   "fiyat": 315
   },
   {
    "id": "amber",
    "kat": "bira",
    "ad": "Amber",
    "tip": "adet",
-   "fiyat": 275
-  },
-  {
-   "id": "tuborg-gold",
-   "kat": "bira",
-   "ad": "Tuborg Gold",
-   "tip": "adet",
-   "fiyat": 275
+   "fiyat": 295
   },
   {
    "id": "tuborg-filtresiz",
    "kat": "bira",
    "ad": "Tuborg Filtresiz",
    "tip": "adet",
-   "fiyat": 275
+   "fiyat": 295
   },
   {
    "id": "selection-kirmizi",
@@ -1949,11 +1942,11 @@
    "boylar": [
     {
      "ad": "37.5cl",
-     "fiyat": 800
+     "fiyat": 850
     },
     {
      "ad": "75cl",
-     "fiyat": 1150
+     "fiyat": 1300
     }
    ]
   },
@@ -1965,11 +1958,11 @@
    "boylar": [
     {
      "ad": "37.5cl",
-     "fiyat": 900
+     "fiyat": 950
     },
     {
      "ad": "75cl",
-     "fiyat": 1550
+     "fiyat": 1700
     },
     {
      "ad": "Kadeh",
@@ -1985,7 +1978,7 @@
    "boylar": [
     {
      "ad": "37.5cl",
-     "fiyat": 1000
+     "fiyat": 1100
     },
     {
      "ad": "Kadeh",
@@ -2430,7 +2423,7 @@
    "kat": "kahvalti",
    "ad": "tavada tortu",
    "tip": "porsiyon",
-   "fiyat": 350,
+   "fiyat": 400,
    "cev": {
     "en": "Tortu (Pan-Fried)",
     "de": "Tortu (in der Pfanne gebraten)",
@@ -2501,7 +2494,7 @@
    "kat": "etler",
    "ad": "saç kavurma",
    "tip": "porsiyon",
-   "fiyat": 850,
+   "fiyat": 950,
    "icerikler": [
     "soğan",
     "domates"
@@ -2650,11 +2643,11 @@
    "boylar": [
     {
      "ad": "Küçük",
-     "fiyat": 170
+     "fiyat": 200
     },
     {
      "ad": "Büyük",
-     "fiyat": 340
+     "fiyat": 300
     }
    ],
    "aciklamaCev": {
@@ -2707,11 +2700,11 @@
    "boylar": [
     {
      "ad": "Küçük",
-     "fiyat": 145
+     "fiyat": 150
     },
     {
      "ad": "Büyük",
-     "fiyat": 290
+     "fiyat": 300
     }
    ],
    "cev": {
@@ -2796,11 +2789,11 @@
    "boylar": [
     {
      "ad": "Küçük",
-     "fiyat": 450
+     "fiyat": 500
     },
     {
      "ad": "Büyük",
-     "fiyat": 700
+     "fiyat": 800
     }
    ],
    "cev": {
@@ -2824,11 +2817,11 @@
    "boylar": [
     {
      "ad": "Küçük",
-     "fiyat": 145
+     "fiyat": 150
     },
     {
      "ad": "Büyük",
-     "fiyat": 290
+     "fiyat": 300
     }
    ],
    "cev": {
@@ -2909,11 +2902,11 @@
    "boylar": [
     {
      "ad": "Küçük",
-     "fiyat": 140
+     "fiyat": 150
     },
     {
      "ad": "Büyük",
-     "fiyat": 290
+     "fiyat": 300
     }
    ],
    "cev": {
@@ -2931,11 +2924,11 @@
    "boylar": [
     {
      "ad": "Küçük",
-     "fiyat": 140
+     "fiyat": 150
     },
     {
      "ad": "Büyük",
-     "fiyat": 280
+     "fiyat": 300
     }
    ],
    "cev": {
@@ -3000,11 +2993,11 @@
    "boylar": [
     {
      "ad": "Küçük",
-     "fiyat": 145
+     "fiyat": 150
     },
     {
      "ad": "Büyük",
-     "fiyat": 290
+     "fiyat": 300
     }
    ],
    "cev": {
@@ -3055,7 +3048,7 @@
    "kat": "kahvalti",
    "ad": "Kıymalı gözleme",
    "tip": "adet",
-   "fiyat": 300,
+   "fiyat": 320,
    "cev": {
     "en": "Gözleme with Minced Meat",
     "de": "Gözleme mit Hackfleisch",
@@ -3102,11 +3095,11 @@
    "boylar": [
     {
      "ad": "Küçük",
-     "fiyat": 140
+     "fiyat": 150
     },
     {
      "ad": "Büyük",
-     "fiyat": 280
+     "fiyat": 300
     }
    ],
    "cev": {
@@ -3121,8 +3114,7 @@
    "kat": "balik",
    "ad": "küçük dil",
    "tip": "gram",
-   "kgFiyat": 1400,
-   "yok": true
+   "kgFiyat": 1500
   },
   {
    "id": "ceyrek-sardalya",
@@ -3165,11 +3157,11 @@
    "boylar": [
     {
      "ad": "Küçük",
-     "fiyat": 140
+     "fiyat": 150
     },
     {
      "ad": "Büyük",
-     "fiyat": 280
+     "fiyat": 300
     }
    ]
   },
@@ -3178,7 +3170,7 @@
    "kat": "kahvalti",
    "ad": "kavurmalı yumurta",
    "tip": "porsiyon",
-   "fiyat": 350
+   "fiyat": 400
   },
   {
    "id": "deniz-cupra",
@@ -3195,11 +3187,11 @@
    "boylar": [
     {
      "ad": "Küçük",
-     "fiyat": 140
+     "fiyat": 150
     },
     {
      "ad": "Büyük",
-     "fiyat": 280
+     "fiyat": 300
     }
    ],
    "yok": true
@@ -3246,11 +3238,11 @@
    "boylar": [
     {
      "ad": "Küçük",
-     "fiyat": 140
+     "fiyat": 150
     },
     {
      "ad": "Büyük",
-     "fiyat": 280
+     "fiyat": 300
     }
    ],
    "yok": true
@@ -3324,11 +3316,11 @@
    "boylar": [
     {
      "ad": "Küçük",
-     "fiyat": 140
+     "fiyat": 150
     },
     {
      "ad": "Büyük",
-     "fiyat": 280
+     "fiyat": 300
     }
    ],
    "yok": true
@@ -3358,11 +3350,11 @@
    "boylar": [
     {
      "ad": "Küçük",
-     "fiyat": 140
+     "fiyat": 150
     },
     {
      "ad": "Büyük",
-     "fiyat": 280
+     "fiyat": 300
     }
    ]
   },
@@ -3389,11 +3381,11 @@
    "boylar": [
     {
      "ad": "Küçük",
-     "fiyat": 145
+     "fiyat": 150
     },
     {
      "ad": "Büyük",
-     "fiyat": 290
+     "fiyat": 300
     }
    ],
    "yok": true
@@ -3444,11 +3436,11 @@
    "boylar": [
     {
      "ad": "Küçük",
-     "fiyat": 145
+     "fiyat": 15
     },
     {
      "ad": "Büyük",
-     "fiyat": 290
+     "fiyat": 300
     }
    ],
    "yok": true
@@ -3473,7 +3465,7 @@
    "kat": "meze",
    "ad": "Karnıbahar salatası",
    "tip": "porsiyon",
-   "fiyat": 280
+   "fiyat": 300
   },
   {
    "id": "kereviz-tarator-2",
@@ -3483,11 +3475,11 @@
    "boylar": [
     {
      "ad": "Küçük",
-     "fiyat": 280
+     "fiyat": 150
     },
     {
      "ad": "Büyük",
-     "fiyat": 140
+     "fiyat": 300
     }
    ],
    "icerikler": [
@@ -3503,11 +3495,11 @@
    "boylar": [
     {
      "ad": "Küçük",
-     "fiyat": 140
+     "fiyat": 150
     },
     {
      "ad": "Büyük",
-     "fiyat": 280
+     "fiyat": 300
     }
    ],
    "yok": true
@@ -3520,11 +3512,11 @@
    "boylar": [
     {
      "ad": "Küçük",
-     "fiyat": 145
+     "fiyat": 150
     },
     {
      "ad": "Büyük",
-     "fiyat": 290
+     "fiyat": 300
     }
    ],
    "yok": true
@@ -3551,11 +3543,11 @@
    "boylar": [
     {
      "ad": "Küçük",
-     "fiyat": 140
+     "fiyat": 150
     },
     {
      "ad": "Büyük",
-     "fiyat": 280
+     "fiyat": 300
     }
    ],
    "yok": true
@@ -3568,11 +3560,11 @@
    "boylar": [
     {
      "ad": "Küçük",
-     "fiyat": 140
+     "fiyat": 150
     },
     {
      "ad": "Büyük",
-     "fiyat": 280
+     "fiyat": 300
     }
    ]
   },
@@ -3602,7 +3594,7 @@
    "kat": "balik",
    "ad": "büyük dil",
    "tip": "gram",
-   "kgFiyat": 3000
+   "kgFiyat": 3500
   },
   {
    "id": "duble-patates",
