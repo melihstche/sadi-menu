@@ -1,5 +1,5 @@
 {
- "guncellendi": 1798364428427,
+ "guncellendi": 1798370824222,
  "kategoriler": [
   {
    "id": "kahvalti",
@@ -3195,13 +3195,6 @@
     }
    ],
    "yok": true
-  },
-  {
-   "id": "pasta",
-   "kat": "tatli",
-   "ad": "pasta",
-   "tip": "adet",
-   "fiyat": 900
   },
   {
    "id": "ciftlik-cupra",
