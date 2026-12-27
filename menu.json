@@ -1,5 +1,5 @@
 {
- "guncellendi": 1798394589705,
+ "guncellendi": 1798394677875,
  "kategoriler": [
   {
    "id": "kahvalti",
@@ -3421,23 +3421,6 @@
    "ad": "Kaşık ayva",
    "tip": "porsiyon",
    "fiyat": 150
-  },
-  {
-   "id": "kereviz-tarator",
-   "kat": "meze",
-   "ad": "Kereviz tarator",
-   "tip": "boy",
-   "boylar": [
-    {
-     "ad": "Küçük",
-     "fiyat": 15
-    },
-    {
-     "ad": "Büyük",
-     "fiyat": 300
-    }
-   ],
-   "yok": true
   },
   {
    "id": "mevsim-salata",
