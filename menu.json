@@ -1,5 +1,5 @@
 {
- "guncellendi": 1798394741419,
+ "guncellendi": 1798394771466,
  "kategoriler": [
   {
    "id": "kahvalti",
@@ -2872,28 +2872,6 @@
     "de": "Halva-Scheibe",
     "fr": "Tranche de halva"
    }
-  },
-  {
-   "id": "eksili-biber",
-   "kat": "meze",
-   "ad": "ekşili biber",
-   "tip": "boy",
-   "boylar": [
-    {
-     "ad": "Küçük",
-     "fiyat": 150
-    },
-    {
-     "ad": "Büyük",
-     "fiyat": 300
-    }
-   ],
-   "cev": {
-    "en": "Peppers in Sour Sauce",
-    "de": "Paprika in saurer Soße",
-    "fr": "Poivrons à la sauce aigre"
-   },
-   "yok": true
   },
   {
    "id": "salatalik-bavyera",
