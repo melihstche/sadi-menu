@@ -1,5 +1,5 @@
 {
- "guncellendi": 1798394677875,
+ "guncellendi": 1798394741419,
  "kategoriler": [
   {
    "id": "kahvalti",
@@ -744,28 +744,6 @@
     "de": "Eingelegte Rote Bete",
     "fr": "Betteraves marinées"
    }
-  },
-  {
-   "id": "biber-tursusu",
-   "kat": "meze",
-   "ad": "Biber Turşusu",
-   "tip": "boy",
-   "boylar": [
-    {
-     "ad": "Küçük",
-     "fiyat": 150
-    },
-    {
-     "ad": "Büyük",
-     "fiyat": 300
-    }
-   ],
-   "cev": {
-    "en": "Pickled Peppers",
-    "de": "Eingelegte Paprika",
-    "fr": "Piments marinés"
-   },
-   "yok": true
   },
   {
    "id": "deniz-borulcesi",
