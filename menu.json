@@ -1,5 +1,5 @@
 {
- "guncellendi": 1798364337900,
+ "guncellendi": 1798364358884,
  "kategoriler": [
   {
    "id": "kahvalti",
@@ -1124,7 +1124,7 @@
    "ad": "Köfte",
    "tip": "porsiyon",
    "fiyat": 600,
-   "adetFiyat": 80,
+   "adetFiyat": 100,
    "cev": {
     "en": "Meatballs",
     "de": "Frikadellen",
