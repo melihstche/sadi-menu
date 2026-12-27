@@ -1,5 +1,5 @@
 {
- "guncellendi": 1798370824222,
+ "guncellendi": 1798394589705,
  "kategoriler": [
   {
    "id": "kahvalti",
@@ -892,7 +892,8 @@
     "en": "Zucchini Spread",
     "de": "Zucchini-Aufstrich",
     "fr": "Tartinade de courgettes"
-   }
+   },
+   "yok": true
   },
   {
    "id": "girit",
