@@ -1,5 +1,5 @@
 {
- "guncellendi": 1798394771466,
+ "guncellendi": 1798395157509,
  "kategoriler": [
   {
    "id": "kahvalti",
@@ -3535,6 +3535,22 @@
    "ad": "Duble Patates",
    "tip": "porsiyon",
    "fiyat": 500
+  },
+  {
+   "id": "isli-bahce",
+   "kat": "meze",
+   "ad": "İsli bahçe",
+   "tip": "boy",
+   "boylar": [
+    {
+     "ad": "Küçük",
+     "fiyat": 150
+    },
+    {
+     "ad": "Büyük",
+     "fiyat": 300
+    }
+   ]
   }
  ],
  "boyCev": {
