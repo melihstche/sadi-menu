@@ -184,7 +184,7 @@ footer img{width:40px;height:40px;border-radius:50%;opacity:.9;margin-bottom:8px
    ============================================================ */
 const TEMA={
   mekan:'Poyraz Şadi',
-  fotoKat:['bira','sarap','raki'],      // bu kategorilerde urun fotografi alani var
+  fotoKat:['icecek','bira','sarap','raki'],      // bu kategorilerde urun fotografi alani var
   fotoYol:id=>'foto/'+id+'.jpg',         // beyaz/seffaf zeminli foto -> hepsi ayni sahnede gorunur
   grup:{alkol:{tr:'Alkollü içecekler',en:'Alcoholic drinks',de:'Alkoholische Getränke',fr:'Boissons alcoolisées'}}
 };
@@ -196,6 +196,8 @@ const TEMA={
    - birlestir: ayni urunun Normal/Duble, Kucuk/Buyuk kayitlari tek satir
    - ad: imla duzeltmesi (anahtar = paneldeki ad; panelde ad degisirse
      panelinki gecerli olur). Kalan adlarin her kelimesi buyuk harfle baslar.
+   - adId: urunun QR'daki adi ve cevirileri tumden degisir (anahtar = urun id)
+   - tekFiyat: bu kategorilerde listede yalniz porsiyon fiyati yazar, adet fiyati detayda
    - sira: kategori ici sira (listede olmayan yeni urunler sona eklenir,
      "yok" olanlar her zaman en altta)
    ============================================================ */
@@ -222,6 +224,12 @@ const DUZELT={
     '20 lik teragold':"Teragold 20'lik",'50 lik teragold':"Teragold 50'lik",'70 lik teragold':"Teragold 70'lik",
     '100 lük teragold':"Teragold 100'lük",'35 lik Mercan':"Mercan 35'lik"
   },
+  adId:{
+    'raki-servisi':{ad:'Dışarıdan Rakı Getirme Ücreti (kişi başı)',cev:{en:'Bring Your Own Rakı Fee (per person)',de:'Gebühr für mitgebrachten Rakı (pro Person)',fr:'Droit pour rakı apporté (par personne)'}},
+    'ogrenci-raki-servisi':{ad:'Öğrenci Dışarıdan Rakı Getirme Ücreti (kişi başı)',cev:{en:'Student Bring Your Own Rakı Fee (per person)',de:'Gebühr für mitgebrachten Rakı, Studenten (pro Person)',fr:'Droit pour rakı apporté, étudiant (par personne)'}},
+    'sarap-servisi':{ad:'Dışarıdan Şarap Getirme Ücreti (kişi başı)',cev:{en:'Bring Your Own Wine Fee (per person)',de:'Gebühr für mitgebrachten Wein (pro Person)',fr:'Droit pour vin apporté (par personne)'}}
+  },
+  tekFiyat:['etler'],
   icerik:{
     'Yoğurdu sarimsakli':['Sarımsaklı yoğurt'],'Nar ekşisi Zeytinyağı':['Nar ekşisi','Zeytinyağı'],
     'Süzme yoğurt kereviz sarimsak':['Süzme yoğurt','Kereviz','Sarımsak'],'zeytinyagı':['Zeytinyağı'],
@@ -267,7 +275,7 @@ function duzelt(V){
     p.forEach(([u])=>{if(u!==ana)sil.add(u.id);});
   }
   return U.filter(u=>!sil.has(u.id)).map((u,i)=>{
-    u.ad=DUZELT.ad[u.ad]||baslik(u.ad);
+    const y=DUZELT.adId[u.id]; if(y) Object.assign(u,y); else u.ad=DUZELT.ad[u.ad]||baslik(u.ad);
     if(u.icerikler) u.icerikler=u.icerikler.flatMap(x=>DUZELT.icerik[x]||[bh(x)]);
     const s=DUZELT.sira[u.kat]; u._s=s&&s.includes(u.id)?s.indexOf(u.id):1000+i; return u;
   }).sort((a,b)=>a._s-b._s);
@@ -319,6 +327,7 @@ function secenekler(u){
 function fiyatKisa(u){
   const s=secenekler(u);
   if(u.tip==='gram') return u.kgFiyat>0?tl(u.kgFiyat)+' <span class="sec">/ '+UI[DIL].kg+'</span>':'<span class="sor">'+UI[DIL].gunluk+'</span>';
+  if(DUZELT.tekFiyat.includes(u.kat)&&u.tip==='porsiyon'&&u.fiyat>0) return '<span class="sec">'+UI[DIL].porsiyon+'</span> '+tl(u.fiyat);
   if(s.length===2&&s.every(x=>x[1]>0)) return s.map(([a,f])=>'<span class="sec">'+esc(a)+'</span> '+tl(f)).join(' &nbsp;·&nbsp; ');
   if(s.length){const f=s.map(x=>x[1]).filter(x=>x>0);if(!f.length)return '<span class="sor">'+UI[DIL].sor+'</span>';
     const a=Math.min(...f),b=Math.max(...f);return a===b?tl(a):Number(a).toLocaleString('tr-TR')+' – '+tl(b);}
