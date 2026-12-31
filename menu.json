@@ -1,5 +1,5 @@
 {
- "guncellendi": 1798732881127,
+ "guncellendi": 1798732932840,
  "kategoriler": [
   {
    "id": "kahvalti",
@@ -3537,6 +3537,22 @@
    "id": "isli-bahce",
    "kat": "meze",
    "ad": "İsli bahçe",
+   "tip": "boy",
+   "boylar": [
+    {
+     "ad": "Küçük",
+     "fiyat": 150
+    },
+    {
+     "ad": "Büyük",
+     "fiyat": 300
+    }
+   ]
+  },
+  {
+   "id": "zeytinyagli-ayvali-kereviz",
+   "kat": "meze",
+   "ad": "Zeytinyağlı Ayvalı Kereviz",
    "tip": "boy",
    "boylar": [
     {
