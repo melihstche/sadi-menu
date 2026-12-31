@@ -1,5 +1,5 @@
 {
- "guncellendi": 1798732932840,
+ "guncellendi": 1798732998598,
  "kategoriler": [
   {
    "id": "kahvalti",
@@ -3563,6 +3563,25 @@
      "ad": "Büyük",
      "fiyat": 300
     }
+   ]
+  },
+  {
+   "id": "egeli",
+   "kat": "meze",
+   "ad": "Egeli",
+   "tip": "boy",
+   "boylar": [
+    {
+     "ad": "Küçük",
+     "fiyat": 150
+    },
+    {
+     "ad": "Büyük",
+     "fiyat": 300
+    }
+   ],
+   "icerikler": [
+    "Köz Soğan Köz Patlıcan Köz Biber"
    ]
   }
  ],
