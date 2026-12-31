@@ -1,5 +1,5 @@
 {
- "guncellendi": 1798654763876,
+ "guncellendi": 1798732840462,
  "kategoriler": [
   {
    "id": "kahvalti",
@@ -701,7 +701,8 @@
     "en": "Watermelon",
     "de": "Wassermelone",
     "fr": "Pastèque"
-   }
+   },
+   "yok": true
   },
   {
    "id": "antep",
