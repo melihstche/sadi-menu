@@ -1,5 +1,5 @@
 {
- "guncellendi": 1798732840462,
+ "guncellendi": 1798732855051,
  "kategoriler": [
   {
    "id": "kahvalti",
@@ -893,8 +893,7 @@
     "en": "Girit (herbed cheese dip)",
     "de": "Girit (Kräuterkäse)",
     "fr": "Girit (fromage aux herbes)"
-   },
-   "yok": true
+   }
   },
   {
    "id": "eksili-girit-kabak",
