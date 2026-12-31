@@ -1,5 +1,5 @@
 {
- "guncellendi": 1798732855051,
+ "guncellendi": 1798732881127,
  "kategoriler": [
   {
    "id": "kahvalti",
@@ -3432,8 +3432,7 @@
      "ad": "Büyük",
      "fiyat": 300
     }
-   ],
-   "yok": true
+   ]
   },
   {
    "id": "cerkez-ezmesi",
