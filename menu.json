@@ -1,5 +1,5 @@
 {
- "guncellendi": 1798733032692,
+ "guncellendi": 1798800978309,
  "kategoriler": [
   {
    "id": "kahvalti",
@@ -3602,6 +3602,13 @@
    "icerikler": [
     "Az Acılı"
    ]
+  },
+  {
+   "id": "dogal-portakal-suyu",
+   "kat": "icecek",
+   "ad": "Doğal Portakal suyu",
+   "tip": "adet",
+   "fiyat": 170
   }
  ],
  "boyCev": {
